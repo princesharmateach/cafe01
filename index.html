@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cafe website</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./index.css">
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <link rel="icon" href="https://img.icons8.com/pulsar-color/1200/cafe.jpg">  
+
+</head>
+
+<body>
+  <nav>
+    <div class="st">
+      <h2 id="first">Sequoia Café</h2>
+    </div>
+    
+    <ul>
+      <li><a href="" class="an">home</a></li>
+      <li><a href="#acc" class="an">about</a></li>
+      <li><a href="#service" class="an">service</a></li>
+      <li><a href="#container" class="an">contact</a></li>
+      <button class="btn3" onclick="showCart()">
+        Cart (<span id="cart-count">0</span>)
+      </button>
+    </ul>
+  </nav>
+  <div class="container-fluid">
+    <div class="row">
+      <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner" style="width: 100%;">
+          <div class="carousel-item active" style="width: 100%; height:500px">
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/010/377/416/large_2x/close-up-of-hot-latte-coffee-in-the-cafe-banner-for-website-header-design-with-copy-space-for-text-free-photo.jpg"
+              class="d-block w-100" alt="..." height="100%" width="100%">
+          </div>
+          <div class="carousel-item" style="width: 100%; height:500px">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/59/36/9d/perfect-coffee.jpg"
+              class="d-block w-100" alt="..." width="100%" height="100%">
+          </div>
+          <div class="carousel-item" style="width: 100%; height:500px">
+            <img
+              src="https://colombiancoffee.us/cdn/shop/articles/tips-to-recognize-good-quality-coffee-424970.png?v=1713377616&width=1024"
+              alt="..." width="100%" height="100%">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+  <div id="service">
+  <div class="container-fluid">
+    <div class="row"> 
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://images.openai.com/static-rsc-4/TdE60cg6Sdt0n1_7s3Fi1WHJR1_qvTH1t38YG30-CBTaTX_xyG2QlGUeYgN0YhH2-prq4ZVAgqiz19owy-2LsYv3E_AE48on3OlChQ5s2Prm7F5W12JuInzL9i1kENpZJa6xLZE5sH2qVZP05FJBxeptzWc7MTvVCC-8Pr8ohK_MItT1BVflaXSMo0vpsrlR?purpose=inline"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>Espresso</h1>
+          <button class="btn-grad" onclick="addToCart('Espresso',12)">add to cart</button>
+        </div>
+        <h3>price=$12</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://images.openai.com/static-rsc-4/7dgaA7Ep5H3R2qXz4ZezuZBDvk5qXyqdBEqjKxEvMaxtkFN4FDMz1-_XLrkwM53CaoPWF9DKvKhJvFpCSxnGv20OGBtt2yXAoWZ3Lg7UbBHShHUaWaKV6Ss_cXvktvs7xTrydeAbRP0Jyr1GfbpcDb0kDQ69n1_6OdMuQCxEBAsP4KYc3eK7r5wADARwhuQ_?purpose=inline"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>Cappuccino</h1>
+          <button class="btn-grad" onclick="addToCart('cappuccino',375)">add to cart</button>
+        </div>
+        <h3>price=$375</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://images.openai.com/static-rsc-4/4fUFHdRKJhmxWQfyj_y0xB06-Gxq9Au7z4yU4rFW1RykOAmzvIsMcMD4_Sp9leO2MDe4T2remsgHc4i8tIG_noWsTHxfFA-Hu_7ITayHWX8IpTRgad1PrLWphoSagdWhvX_ylJi69F39QjNt7W5VTzRu5cT45qG_TpCoHlwbTAkrDQZ_F6Fu8iJFJ-zkgdko?purpose=inline"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>Latte</h1>
+          <button class="btn-grad" onclick="addToCart('latte',77)">add to cart</button>
+        </div>
+        <h3>price=$77</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://images.openai.com/static-rsc-4/cd0i6evk_lNtsQULgtCQChgEJiGaYqnrhULh5pLN23NsGEizt6Y8ILSEmx96b2KrzhHgH1dD_dc94bO7vN3oT6LtCB_D3cBip7x39O89QhklzP5qMMfNvUeAzVpGTH6fxfDYGoeeEJcqlOd34bDtV_V-9c1pMIxvtNo60zS_d0UZAWxVUJRC36kgA1u0rbDL?purpose=inline"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>Americano</h1>
+          <button class="btn-grad" onclick="addToCart('americano',97)">add to cart</button>
+        </div>
+        <h3>price=$97</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://images.openai.com/static-rsc-4/Ucu9aGofjiIWwfh2dyEjiWosDJsVmWSfdK4_vPMuGTbNeO9PmRjM4au_Sqh0e_RBKnUYMXWnCk2J4W75AdeXUjA-8lG4XJl-hzF2J6KOTo7hU_m748OGYvLvS_Qvr93AlHhzwcl-SsEjMw4EgPV7BxJxJOZ6uXvOPCcyQ72Cy3t0yV4kAy1VGdrVMmOvQy3S?purpose=inline"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>Mocha</h1>
+          <button class="btn-grad" onclick="addToCart('mocha',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://images.openai.com/static-rsc-4/9IV0fsHr-dZMhC8DlhVCihlfJr_GDMqkbvQ_2LarsUyCJqxSJD_bJlXYwAeOWfI-6oEkfednViQ5_2xzFI3NKoSc4AyL7eBF-RCJmv-BCDhsezDu1WuSPDVC-cr7yx6KkdgV6sdg95xbD0vH3zxx5VdPPI_ouHEEQEQV0w98r6pJi8Jrmt0gGYNLR9QqYjeo?purpose=fullsize"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>Cold Coffee</h1>
+          <button class="btn-grad" onclick="addToCart('cold coffee',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://www.allrecipes.com/thmb/chsZz0jqIHWYz39ViZR-9k_BkkE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/8624835-how-to-make-a-cappuccino-beauty-4x3-0301-13d55eaad60b42058f24369c292d4ccb.jpg"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>Filter Coffee</h1>
+          <button class="btn-grad" onclick="addToCart('filter',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img src="https://www.wcrf.org/wp-content/uploads/2024/08/Coronation-chicken-sandwiches-SQ.jpg" alt=""
+            width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>chicken sandwiche</h1>
+          <button class="btn-grad" onclick="addToCart('chicken sandwiche',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://myborosil.com/cdn/shop/articles/Paneer-Tikka-Recipe_30010e2b-b734-4878-b157-b31d752f1b0c.jpg?v=1752338700"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>paneer tikka</h1>
+          <button class="btn-grad" onclick="addToCart(' paneer tikka',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img src="https://restaurant.wpdevart.com/wp-content/uploads/2025/04/Pepperoni-Pizza.jpg" alt="" width="100%"
+            height="100%">
+        </div>
+        <div class="deltal">
+          <h1>pizza</h1>
+          <button class="btn-grad" onclick="addToCart(' pizza',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://www.foodandwine.com/thmb/Wd4lBRZz3X_8qBr69UOu2m7I2iw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/classic-cheese-pizza-FT-RECIPE0422-31a2c938fc2546c9a07b7011658cfd05.jpg"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>cheese pizaa</h1>
+          <button class="btn-grad" onclick="addToCart(' cheese pizza',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://recipesblob.oetker.in/assets/d8a4b00c292a43adbb9f96798e028f01/1272x764/pizza-pollo-arrostojpg.webp"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>chicken pizza</h1>
+          <button class="btn-grad" onclick="addToCart('chicken pizza',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img src="https://dukaan.b-cdn.net/700x700/webp/507067/49ace109-bfd4-49b9-8860-b01c24191b85.png" alt=""
+            width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>burger</h1>
+          <button class="btn-grad" onclick="addToCart('burger',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://www.southernliving.com/thmb/neXdkcBhnuLrIuF30-ZJ8GYVr-E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Supreme_Pizza_006-3b04db62117d404e9c37b126d7a7f0a2.jpg"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>supremem pizza</h1>
+          <button class="btn-grad" onclick="addToCart('supremem pizza',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://mojo.generalmills.com/api/public/content/eyTmnr4zWUecG-OE5kr6og_webp_base.webp?v=58a5d954&t=191ddcab8d1c415fa10fa00a14351227"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>pizza cake</h1>
+          <button class="btn-grad" onclick="addToCart(' pizza cake',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="divimage">
+          <img
+            src="https://www.seriouseats.com/thmb/c9291mRIx6n1mtaxIRuypUe4mhs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__2017__02__20170216-detroit-style-pizza-47-1500x1125-1-233d75e6021048b3bf3cf28bd59d310b.jpg"
+            alt="" width="100%" height="100%">
+        </div>
+        <div class="deltal">
+          <h1>pan pizza</h1>
+          <button class="btn-grad" onclick="addToCart('pan pizza',75)">add to cart</button>
+        </div>
+        <h3>price=$75</h3>
+      </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-12" id="acc">
+        <h1 id="explore">Explore options near me</h1>
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+               <h2 class="handing2">Popular cuisines near me</h2> 
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul>
+                  <li>beverages near me</li>
+                  <li> biryani near me</li>
+                  <li> buragr near me</li>
+                  <li> cafe near me</li>
+                  <li> chinese near me</li>
+                  <li> coffee near me</li>
+                  <li> contintal near me</li>
+                  <li> desserts near me</li>
+                  <li> italian near me</li>
+                  <li>momos near me</li>
+                  <li>mughlai near me</li>
+                  <li>north indian near me</li>
+                  <li> pizza near me</li>
+                  <li>rajasthani near me</li>
+                  <li>rolls near me</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                <h2 class="handing2">Popular restaurant types near me</h2>
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul>
+                  <li>bakeries near me</li>
+                  <li>bars near me</li>
+                  <li>beverage shops near me</li>
+                  <li>bhojanalya near me</li>
+                  <li>cafes near me</li>
+                  <li> clubs near me</li>
+                  <li>cockail near me</li>
+                  <li>dessert porlors near me</li>
+                  <li>fine dining near me</li>
+                  <li>kiosks near me</li>
+                  <li>lounges near me</li>
+                  <li>quick bites near me</li>
+                  <li>paan shop near me</li>
+                  <li>sweet shops near me</li>
+                  <li>food trucks near me</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                <h2 class="handing2">Explore Dining Cities at Zomato</h2>
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+               <ul style="list-style-type: none;">
+                <li>kota</li>
+                <li>pune</li>
+                <li>jaipur</li>
+                <li>alwar</li>
+                <li>agra</li>
+                <li>baruipur</li>
+                <li>bhopal</li>
+                <li>bavla</li>
+                <li>bokaro</li>
+                <li>chamba</li>
+                <li>bhiali</li>
+                <li>cumbum</li>
+                <li>damoh</li>
+                <li> delhi ncr</li>
+               </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefore" aria-expanded="false" aria-controls="collapsefore">
+               <h2 class="handing2">Restaurants in Popular Locations</h2>
+              </button>
+            </h2>
+            <div id="collapsefore" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+               <ul >
+                <li>hotal om </li>
+                <li>itc rajputana</li>
+                <li>hotal narrani</li>
+                <li>hota shalimar</li>
+                <li>sarovar portic</li>
+                <li>hota ghooma</li>
+                <li>hota golden</li>
+                <li>the fren hotel</li>
+                <li>hotel raj plaza</li>
+               </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefiv" aria-expanded="false" aria-controls="collapsefiv">
+                <h2 class="handing2">Discover More Fun</h2>
+              </button>
+            </h2>
+            <div id="collapsefiv" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+
+               <ul>
+                <p>movie ticket booking</p>
+                <li>event tickets</li>
+                <li>thing to do</li>
+               </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <section class="hero">
+    <div class="hero-content">
+      <h2>order now</h2>
+      <p></p>
+      <a href="contact.html" class="btn" style="color: #000;">Join Now</a>
+    </div>
+  </section>
+
+
+
+  
+  <script>
+    ScrollReveal().reveal('.hero-content', { delay: 300, origin: 'bottom', distance: '50px' });
+    ScrollReveal().reveal('.feature', { interval: 200 });
+  </script>
+  <section class="contact">
+    <div id="container">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button  id="ba" type="submit" class="btn">Send</button>
+      </form>
+    </div>
+    <footer>
+      <p>&copy; 2025 .SEQUOIA CAFÉ
+        All Rights Reserved.</p>
+    </footer>
+  
+  </section>
+
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./index.js"></script>
+  
+</body>
+
+</html>

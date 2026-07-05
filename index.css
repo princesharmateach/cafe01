@@ -1,0 +1,273 @@
+#first {
+    margin-top: 25px;
+    text-transform: uppercase;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: -7px;
+    background-color: antiquewhite;
+    align-items: center;
+    text-transform: capitalize;
+  }
+
+  .st {
+    height: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    
+    font-size: 26px;
+
+  }
+
+  .st img {
+    width: 100px;
+    border-radius: 100%;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style-type: none;
+    gap: 28px;
+    
+    font-size: 36px;
+    margin-top: 10px;
+  }
+
+  .an {
+    text-decoration: none;
+    display: block;
+    transition: 1s;
+    color: black;
+  }
+
+  .an:hover {
+    color: orange;
+  }
+
+  .col-3 {
+    background-color: antiquewhite;
+    border-radius: 20px 20px 0px 0px;
+
+    height: 461px;
+    margin-bottom: 30px;
+  }
+
+  .col-3 img {
+    border-radius: 20px 20px 0px 0px;
+    height: 275px;
+  }
+
+  .deltal {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 29px;
+  }
+
+  .btn-grad {
+
+    background-image: linear-gradient(to right, #E55D87 0%, #5FC3E4 51%, #E55D87 100%);
+
+    margin: 10px;
+    padding: 15px 14px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    box-shadow: 0 0 20px #eee;
+    border-radius: 10px;
+    display: block;
+    outline: none;
+    border: none;
+  }
+
+  .btn-grad:hover {
+    background-position: right center;
+    color: #fff;
+    text-decoration: none;
+  }
+
+
+  .row {
+    justify-content: space-around;
+    padding-bottom: 50px;
+  }
+
+  .divimage {
+    margin-top: 26px;
+    height: 300px;
+  }
+
+  h1 {
+    font-size: 36px;
+    text-transform: capitalize;
+  }
+
+  h3 {
+    font-size: 28px;
+  }
+
+  .last {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    color: wheat;
+
+
+  }
+
+  #foo {
+    height: 100px;
+    background-color: black;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    color: wheat;
+  }
+
+  .btn3 {
+    background-color: orange;
+    border-radius: 20px;
+    border: none;
+    
+  }.hero {
+    background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+    padding: 4rem 0;
+    text-align: center;
+    color: wheat;
+  }
+  
+  .hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: wheat;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: wheat;
+  }
+  
+  .btn {
+    background: #0ff;
+    color: #000;
+    padding: 0.8rem 2rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition:  0.3s;
+    color: wheat;
+  }
+  
+  .btn:hover {
+    background: #0cf;
+  }
+  
+  .features {
+    background: #222;
+    padding: 3rem 0;
+    text-align: center;
+    color: wheat;
+  }
+  
+  .feature {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: wheat;
+  }
+  
+  .contact {
+    padding: 4rem 0;
+    background: #1a1a1a;
+    color: wheat;
+  }
+  
+  .contact h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    
+  }
+  
+  form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  input, textarea {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #000;
+    margin-top: 2rem;
+    color: wheat;
+  }
+  
+  @media (max-width: 768px) {
+    #container {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    nav a {
+      margin: 10px 0;
+    }
+  
+    .hero h2 {
+      font-size: 2rem;
+    }
+  }
+  #acc{
+    
+    height: 79%;
+    margin-top: 20px;
+    background: #00416A;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #E4E5E6, #00416A);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #E4E5E6, #00416A); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+  }
+#ba{
+color: black;
+}
+.accordion-body ul{
+display: flex;
+gap: 30px;
+list-style-type: circle;
+font-size: 20px;
+justify-self: start;
+align-items: start;
+}
+.handing2{
+font-size: 20px;
+}
+#explore{
+padding-top: 14px;
+}
+.accordion{
+padding-top: 46px;
+}
+body{
+  width: 99%;
+}
+.deltal h1{
+  font-size: 26px;
+}
